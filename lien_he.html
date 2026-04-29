@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liên hệ</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .contact-container {
+            max-width: 600px;
+            margin: 50px auto;
+            background: rgba(255, 255, 255, 0.9);
+            padding: 30px 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+        }
+
+        .contact-container h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #2c3e50;
+        }
+
+        form label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #333;
+        }
+
+        form input, form textarea {
+            width: 100%;
+            padding: 10px 12px;
+            margin-bottom: 20px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-family: inherit;
+        }
+
+        form button {
+            background-color: #5c6e7a;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            font-size: 1rem;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        form button:hover {
+            background-color: #798d9a;
+        }
+
+        @media (max-width: 600px) {
+            .contact-container {
+                padding: 20px;
+                margin: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="wrapper">
+    <nav>
+        <ul class="menu">
+            <li class="menu-item"><a href="index.html">Trang chủ</a></li>
+            <li class="menu-item"><a href="gioi_thieu.html">Giới thiệu</a></li>
+            <li class="menu-item"><a href="du_an.html">Dự án</a></li>
+            <li class="menu-item"><a href="lien_he.html">Liên hệ</a></li>
+        </ul>
+    </nav>
+
+    <section class="contact-container">
+        <h2>Liên hệ với tôi</h2>
+        <form>
+            <label for="name">Họ và tên</label>
+            <input type="text" id="name" name="name" placeholder="Nhập họ tên của bạn..." required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="Nhập email..." required
+                pattern="^[a-zA-Z0-9._%+-]+@gmail\.com$"
+                title="Vui lòng nhập email với đuôi @gmail.com">
+
+            <label for="phone">Số điện thoại</label>
+            <input type="tel" id="phone" name="phone" placeholder="Nhập số điện thoại 10 số..." required
+                pattern="^\d{10}$"
+                title="Số điện thoại phải gồm 10 chữ số">
+
+            <label for="zalo">Số Zalo</label>
+            <input type="tel" id="zalo" name="zalo" placeholder="Nhập số Zalo 10 số..." required
+                pattern="^\d{10}$"
+                title="Số Zalo phải gồm 10 chữ số">
+
+            <label for="fanpage">Fanpage Facebook (không bắt buộc)</label>
+            <input type="text" id="fanpage" name="fanpage" placeholder="Nhập tên hoặc link fanpage Facebook">
+
+            <label for="message">Nội dung</label>
+            <textarea id="message" name="message" rows="5" placeholder="Bạn muốn nói gì đó?" required></textarea>
+
+            <button type="submit">Gửi liên hệ</button>
+        </form>
+    </section>
+</div>
+    <footer>
+        <h3>Cảm ơn vì đã quan tâm đến tôi!!!</h3>
+        <p><strong>Liên hệ: duongthituyetnhi19@gmail.com | 0399163178</strong></p>
+    </footer>
+</body>
+</html>

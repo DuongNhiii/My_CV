@@ -1,0 +1,128 @@
+/*Reset cơ bản để loại bỏ margin, padding mặc định và thiết lập box sizing*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/*Style cho toàn bộ trang*/
+body{
+    font-family: 'Segoe UI', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-image: url('images/bg-sky.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin: 0;
+    min-height: 100vh;
+    /*background-color: #dbe7aa;*/
+    color: #333; /*Màu chữ*/
+    line-height: 1.6; /*Khoảng cách dòng*/
+    padding: 20px; /*Khoảng cách bên trong*/
+}
+/*Thanh menu chính*/
+nav{
+    background-color: rgb(91, 102, 118);
+    border-radius: 15px;
+    width: fit-content; 
+    padding: 10px 30px; /*padding trên dưới*/
+    margin: 0 auto 30px auto; 
+    /* margin-bottom: 30px; *//*cách phần dưới*/
+    
+}
+/*Danh sách Menu*/
+.menu{
+    align-items: center;
+    list-style: none; /*Bỏ dấu chấm mặc định*/
+    display: flex; /*Hiển thị theo hàng ngang*/
+    justify-content: center; /*Căn giữa*/
+    gap: 30px; /*Khoảng cách giữa các mục*/
+}
+/*Mỗi mục trong menu*/
+.menu-item{
+    color: black; /*màu chữ*/
+   
+    cursor: pointer; /*con trỏ chuột dạng pointer khi hover*/
+    font-weight: 600; /*chữ đậm*/
+    transition: color 0.3s ease; /*Hiệu ứng chuyển màu mượt*/
+}
+
+/*Khi rê chuột vào menu-item*/
+.menu-item:hover{
+    color: #a7ab81;
+}
+
+/*Phần giới thiệu*/
+.intro{
+    text-align: center;
+    margin-bottom: 40px; /*Khoảng cách phía dưới*/
+}
+/*Tiêu đề chính trong intro*/
+.intro h1{
+    font-size: 2.8rem; /*Cỡ chứ lớn*/
+    margin-bottom: 10px;
+    color: #222;
+}
+.intro p{
+    font-size: 1.2rem;/*Cỡ chữ vừa*/
+    margin-bottom: 6px; /*Khoảng cách dưới*/
+}
+
+/*Phần dự án*/
+.projects{
+    max-width: 600px; /*chiều rộng tối đa*/
+    margin: 0 auto 50px auto; /*Canh giữa ngang, canh dưới 50px*/
+    background: rgb(226, 218, 129);
+    padding: 20px 30px; /*Khoảng cách bên trong*/
+    border-radius: 8px;
+    box-shadow: 0 0 8px rgba(0,0,0,0.1); /*Đổ bóng nhẹ*/
+}
+/*Tiêu đề phụ phần dự án*/
+.projects h2{
+    margin-bottom: 15px;
+    color: #222;
+}
+
+/*Danh sách các dự án*/
+.projects ul{
+    list-style-type: disc; /*dấu chấm đầu dòng*/
+    padding-left: 20px; /*thụt đầu dòng*/
+}
+/*Mỗi mục dự án*/
+.projects li{
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+}
+
+/* Cho body chiếm toàn bộ chiều cao */
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+/* Wrapper chứa toàn bộ nội dung trừ footer */
+.wrapper {
+    min-height: calc(100vh - 70px);  /* Giảm đi chiều cao ước lượng của footer */
+    padding-bottom: 70px;
+}
+
+/* Footer nằm sát đáy */
+footer {
+    background-color: #f0f0f0;
+    color: #333;
+    text-align: center;
+    font-size: 0.95rem;
+    padding: 20px 15px;
+    border-radius: 8px 8px 0 0;
+    position: relative; /* Đảm bảo footer không trôi */
+    bottom: 0;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+
+
+.menu-item a{
+    text-decoration: none; /*Bỏ dấu gạch châm*/
+    color: inherit; /*Giữ màu giống li*/
+    transition: color 0.3s ease;
+}
